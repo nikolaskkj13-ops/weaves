@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Weaves</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <main class="login-page">
+    <div class="login-card">
+      <img src="imagens/logo.png" alt="Logo" class="login-logo">
+
+      <h1>Bem-vindo de volta à<br><span>Weaves</span></h1>
+
+      <form>
+        <label>E-mail</label>
+
+<div class="input-box">
+    <i data-lucide="mail"></i>
+    <input type="email" placeholder="Digite seu e-mail">
+</div>
+
+        <label>Senha</label>
+
+<div class="input-box">
+    <i data-lucide="lock"></i>
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Digite aqui sua senha">
+
+    <i
+        data-lucide="eye"
+        class="toggle-password"
+        id="togglePassword">
+    </i>
+</div>
+
+        <a href="#" class="forgot">Esqueceu a senha?</a>
+
+        <button type="submit">ENTRAR</button>
+        <p class="login-error" id="loginError"></p>
+      </form>
+
+      <p class="register">
+        Ainda não tem uma conta? <a href="register.html">Cadastre agora!</a>
+      </p>
+    </div>
+  </main>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+lucide.createIcons();
+
+const form = document.querySelector("form");
+const email = document.querySelector('input[type="email"]');
+const password = document.getElementById("password");
+const error = document.getElementById("loginError");
+
+form.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    error.textContent = "";
+
+    if(email.value.trim() === ""){
+        error.textContent = "Enter email";
+        return;
+    }
+
+    if(password.value.trim() === ""){
+        error.textContent = "Enter password";
+        return;
+    }
+
+});
+</script>
+</body>
+</html>

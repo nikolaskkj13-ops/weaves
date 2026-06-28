@@ -1,0 +1,141 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Inter, Arial, sans-serif;
+}
+
+.login-page{
+  min-height:100vh;
+  background:#d80455;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.login-card{
+  width:520px;
+  background:#251018;
+  border-radius:8px;
+  padding:56px 48px;
+  color:#fff;
+}
+
+.login-logo{
+  display:block;
+  width:140px;
+  margin:0 auto 60px;
+}
+
+.login-card h1{
+  font-size:32px;
+  line-height:1.25;
+  margin-bottom:32px;
+}
+
+.login-card h1 span{
+  color:#ff1493;
+}
+
+.login-card label{
+  display:block;
+  font-size:13px;
+  color:#b9aab1;
+  margin-bottom:10px;
+}
+
+.login-card input{
+  width:100%;
+  background:transparent;
+  border:0;
+  border-bottom:1px solid rgba(255,255,255,.18);
+  padding:14px 0;
+  color:#fff;
+  margin-bottom:28px;
+  outline:none;
+}
+
+.login-card input::placeholder{
+  color:#9c8c93;
+}
+
+.forgot{
+  display:block;
+  text-align:right;
+  color:#fff;
+  font-size:13px;
+  font-weight:700;
+  text-decoration:none;
+  margin-bottom:22px;
+}
+
+.login-card button{
+  width:100%;
+  height:54px;
+  border:none;
+  border-radius:999px;
+  background:#ff0081;
+  color:#fff;
+  font-weight:800;
+  cursor:pointer;
+}
+
+.register{
+  margin-top:40px;
+  text-align:center;
+  font-weight:700;
+  font-size:14px;
+}
+
+.register a{
+  color:#ff1493;
+  text-decoration:none;
+}
+.input-box{
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    border-bottom:1px solid rgba(255,255,255,.18);
+
+    margin-bottom:28px;
+}
+
+.input-box svg{
+    width:18px;
+    height:18px;
+    color:#ff0081;
+    flex-shrink:0;
+}
+
+.input-box input{
+    border:none;
+    margin:0;
+    flex:1;
+}
+.toggle-password{
+    width:18px;
+    height:18px;
+
+    color:#ff0081;
+
+    cursor:pointer;
+
+    transition:.25s;
+}
+
+.toggle-password:hover{
+    opacity:.7;
+}
+
+.login-error{
+    margin-top:16px;
+
+    color:#ff4d6d;
+
+    font-size:14px;
+
+    text-align:center;
+
+    min-height:20px;
+}

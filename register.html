@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro | Weaves</title>
+  <link rel="stylesheet" href="register.css">
+</head>
+<body>
+
+  <main class="register-page">
+    <div class="register-card">
+
+      <img src="imagens/logo.png" alt="Weaves" class="register-logo">
+
+      <h1>Bora começar?</h1>
+      <p class="subtitle">Preencha as informações abaixo</p>
+
+      <form>
+        <label>Nome Completo</label>
+        <div class="input-box">
+          <i data-lucide="circle-user"></i>
+          <input type="text" placeholder="Digite seu nome completo">
+        </div>
+
+        <label>Telefone</label>
+        <div class="input-box">
+          <i data-lucide="phone"></i>
+          <input type="text" placeholder="(00) 00000-0000">
+        </div>
+
+        <label>CPF</label>
+        <div class="input-box">
+          <i data-lucide="badge-check"></i>
+          <input type="text" placeholder="000.000.000-00">
+        </div>
+
+        <label>E-mail</label>
+        <div class="input-box">
+          <i data-lucide="mail"></i>
+          <input type="email" placeholder="Digite seu e-mail">
+        </div>
+
+        <label>Senha</label>
+        <div class="input-box">
+          <i data-lucide="key-round"></i>
+          <input type="password" id="password" placeholder="Digite sua senha">
+          <i data-lucide="eye" class="toggle-password" id="togglePassword"></i>
+        </div>
+
+        <label>Confirmar Senha</label>
+        <div class="input-box">
+          <i data-lucide="key-round"></i>
+          <input type="password" id="confirmPassword" placeholder="Digite sua confirmar senha">
+          <i data-lucide="eye" class="toggle-password" id="toggleConfirm"></i>
+        </div>
+
+        <ul class="password-rules">
+          <li id="rule-length">✕ Entre 10 e 32 caracteres</li>
+          <li id="rule-upper">✕ Pelo menos 1 letra maiúscula</li>
+          <li id="rule-lower">✕ Pelo menos 1 letra minúscula</li>
+          <li id="rule-special">✕ Pelo menos 1 caractere especial</li>
+        </ul>
+
+        <div class="upload-grid">
+          <label class="upload-card">
+            <strong>Frente do RG/CNH</strong>
+            <input type="file" hidden>
+            <div class="upload-box">
+              <i data-lucide="cloud-upload"></i>
+              <p>Formatos aceitos: JPEG, PNG, JPG e PDF. Menor que 5mb.</p>
+            </div>
+          </label>
+
+          <label class="upload-card">
+            <strong>Verso do RG/CNH</strong>
+            <input type="file" hidden>
+            <div class="upload-box">
+              <i data-lucide="cloud-upload"></i>
+              <p>Formatos aceitos: JPEG, PNG, JPG e PDF. Menor que 5mb.</p>
+            </div>
+          </label>
+
+          <label class="upload-card">
+            <strong>Selfie com RG/CNH</strong>
+            <input type="file" hidden>
+            <div class="upload-box">
+              <i data-lucide="cloud-upload"></i>
+              <p>Formatos aceitos: JPEG, PNG, JPG e PDF. Menor que 5mb.</p>
+            </div>
+          </label>
+        </div>
+
+        <button type="submit">CONTINUAR</button>
+
+        <p class="login-link">
+          Já tem uma conta? <a href="login.html">Entrar agora!</a>
+        </p>
+      </form>
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="register.js"></script>
+</body>
+</html>
